@@ -1,6 +1,6 @@
---extra-index-url https://download.pytorch.org/whl/cu117
+--extra-index-url https://download.pytorch.org/whl/cu130
 
-lightning==2.0.0
+lightning==2.6.6
 pytorch-forecasting==1.0.0
 
 pandas
